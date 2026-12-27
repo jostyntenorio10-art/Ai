@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">AUREN — Your voice. Your device. Your control.</title>
+<desc id="desc">A luminous blue and gold neural sphere beside the AUREN wordmark on a dark cinematic background.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05070d"/><stop offset=".55" stop-color="#090d16"/><stop offset="1" stop-color="#030407"/></linearGradient>
+  <radialGradient id="orb"><stop stop-color="#f7fbff"/><stop offset=".08" stop-color="#55c9ff"/><stop offset=".35" stop-color="#087bda" stop-opacity=".9"/><stop offset=".72" stop-color="#092a59" stop-opacity=".55"/><stop offset="1" stop-color="#02050c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#087dff"/><stop offset=".52" stop-color="#7bcfff"/><stop offset="1" stop-color="#e7a83d"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/>
+<g opacity=".45" fill="none" stroke="url(#line)" stroke-width="2">
+ <path d="M-50 120 C260 -80 480 40 650 5 S1000 20 1260 -70"/>
+ <path d="M-40 440 C220 300 390 520 650 460 S1120 390 1650 500"/>
+ <path d="M-20 60 C240 220 350 10 570 100 S930 170 1200 90 S1480 50 1630 120"/>
+</g>
+<g transform="translate(365 260)">
+ <circle r="190" fill="url(#orb)" opacity=".95"/>
+ <circle r="138" fill="none" stroke="#168cff" stroke-width="3" opacity=".85" filter="url(#glow)"/>
+ <circle r="119" fill="none" stroke="#f1b44c" stroke-width="1.8" opacity=".8" stroke-dasharray="5 12"/>
+ <ellipse rx="205" ry="74" fill="none" stroke="#168cff" stroke-width="3" transform="rotate(-28)" opacity=".9" filter="url(#glow)"/>
+ <ellipse rx="200" ry="68" fill="none" stroke="#e8a63e" stroke-width="2.5" transform="rotate(28)" opacity=".9"/>
+ <ellipse rx="155" ry="190" fill="none" stroke="#4dbdff" stroke-width="1.5" transform="rotate(55)" opacity=".5"/>
+ <g stroke="#79d4ff" stroke-width="3" opacity=".85">
+  <path d="M-68 -25 L-34 -72 L0 -8 L38 -80 L75 -20"/>
+  <path d="M-78 38 L-24 8 L18 70 L66 20"/>
+  <path d="M-10 -100 L18 -48 L-5 5 L45 84"/>
+ </g>
+ <circle r="16" fill="#e9faff" filter="url(#glow)"/>
+ <circle r="5" fill="#fff"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="700" y="270" font-size="142" font-weight="700" letter-spacing="20" fill="#f4f7fc">AUREN</text>
+ <rect x="710" y="315" width="700" height="4" rx="2" fill="url(#line)"/>
+ <text x="710" y="385" font-size="38" letter-spacing="1.5" fill="#d8e1ef">Your voice. Your device. <tspan fill="#e8b04c">Your control.</tspan></text>
+ <text x="714" y="445" font-size="17" letter-spacing="6" fill="#73839b">ANDROID VOICE ASSISTANT</text>
+</g>
+</svg>
